@@ -1,0 +1,5 @@
+C:\Users\Matteo Tarquinio\weather\obj\Debug\net9.0\weather.csproj.AssemblyReference.cache
+C:\Users\Matteo Tarquinio\weather\obj\Debug\net9.0\weather.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Matteo Tarquinio\weather\obj\Debug\net9.0\weather.AssemblyInfoInputs.cache
+C:\Users\Matteo Tarquinio\weather\obj\Debug\net9.0\weather.AssemblyInfo.cs
+C:\Users\Matteo Tarquinio\weather\obj\Debug\net9.0\weather.csproj.CoreCompileInputs.cache
